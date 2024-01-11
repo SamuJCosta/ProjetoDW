@@ -14,13 +14,14 @@ $config = [
     'components' => [
         'request' => [
             // !!! insert a secret key in the following (if it is empty) - this is required by cookie validation
-            'cookieValidationKey' => 'DB3mJObXlT60SYUez5vQ1VskV1rh826u',
+            'cookieValidationKey' => '-Ap2gmpKeRjfwaaw5X_fDw-43hGC9tLr',
         ],
         'cache' => [
             'class' => 'yii\caching\FileCache',
         ],
         'user' => [
-            'class' => 'amnah\yii2\user\components\User',
+            'identityClass' => 'app\models\User',
+            'enableAutoLogin' => true,
         ],
         'errorHandler' => [
             'errorAction' => 'site/error',
@@ -50,13 +51,6 @@ $config = [
         ],
         */
     ],
-    'modules' => [
-        'user' => [
-            'class' => 'amnah\yii2\user\Module',
-            'requireEmail' => false,
-            'requireUsername' => true
-        ],
-    ],    
     'params' => $params,
 ];
 
