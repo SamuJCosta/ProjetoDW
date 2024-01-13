@@ -20,12 +20,12 @@ class SiteController extends Controller
         return [
             'access' => [
                 'class' => AccessControl::class,
-                'only' => ['logout'],
+                'only' => ['logout', 'login'],
                 'rules' => [
                     [
-                        'actions' => ['logout'],
+                        'actions' => ['logout', 'login', 'register'],
                         'allow' => true,
-                        'roles' => ['@'],
+                        'roles' => ['?'],
                     ],
                 ],
             ],
@@ -33,6 +33,7 @@ class SiteController extends Controller
                 'class' => VerbFilter::class,
                 'actions' => [
                     'logout' => ['post'],
+                    'login' => ['post'],
                 ],
             ],
         ];
@@ -61,7 +62,19 @@ class SiteController extends Controller
      */
     public function actionIndex()
     {
-        return $this->render('index');
+        if(!isset(Yii::$app->user->isGuest)){
+            $this->view->params['action'] = 'index';
+            echo "index"; 
+            echo Yii::$app->user->isGuest; 
+    
+            return $this->render('index');
+ 
+        } else {
+            $this->view->params['action'] = 'login';
+            return $this->render('login');
+        }
+ 
+
     }
 
     /**
@@ -69,6 +82,8 @@ class SiteController extends Controller
      *
      * @return Response|string
      */
+
+     /*
     public function actionLogin()
     {
         if (!Yii::$app->user->isGuest) {
@@ -84,6 +99,30 @@ class SiteController extends Controller
         return $this->render('login', [
             'model' => $model,
         ]);
+    }
+*/
+    public function actionLogin()
+    {   
+        $model = new LoginForm(); 
+
+        echo "login"; 
+        $this->view->params['action'] = 'login';
+        $password = Yii::$app->request->post('password');
+        $email = Yii::$app->request->post('email');
+            if( $model->login( $password, $email) ) {
+                return $this->render('index');
+            }
+        /*
+        return $this->render('login', [
+            'model' => $model,
+        ]);
+        */
+    }
+
+    public function actionRegister()
+    {       
+        echo "register"; 
+        return $this->render('about');
     }
 
     /**
