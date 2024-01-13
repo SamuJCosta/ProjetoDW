@@ -7,49 +7,81 @@
 
 use yii\bootstrap5\ActiveForm;
 use yii\bootstrap5\Html;
+use yii\helpers\Url;
 
 $this->title = 'Login';
 $this->params['breadcrumbs'][] = $this->title;
 ?>
-<div class="site-login">
-    <h1><?= Html::encode($this->title) ?></h1>
-
-    <p>Please fill out the following fields to login:</p>
-
-    <div class="row">
-        <div class="col-lg-5">
-
-            <?php $form = ActiveForm::begin([
-                'id' => 'login-form',
-                'fieldConfig' => [
-                    'template' => "{label}\n{input}\n{error}",
-                    'labelOptions' => ['class' => 'col-lg-1 col-form-label mr-lg-3'],
-                    'inputOptions' => ['class' => 'col-lg-3 form-control'],
-                    'errorOptions' => ['class' => 'col-lg-7 invalid-feedback'],
-                ],
-            ]); ?>
-
-            <?= $form->field($model, 'username')->textInput(['autofocus' => true]) ?>
-
-            <?= $form->field($model, 'password')->passwordInput() ?>
-
-            <?= $form->field($model, 'rememberMe')->checkbox([
-                'template' => "<div class=\"custom-control custom-checkbox\">{input} {label}</div>\n<div class=\"col-lg-8\">{error}</div>",
-            ]) ?>
-
-            <div class="form-group">
-                <div>
-                    <?= Html::submitButton('Login', ['class' => 'btn btn-primary', 'name' => 'login-button']) ?>
-                </div>
-            </div>
-
-            <?php ActiveForm::end(); ?>
-
-            <div style="color:#999;">
-                You may login with <strong>admin/admin</strong> or <strong>demo/demo</strong>.<br>
-                To modify the username/password, please check out the code <code>app\models\User::$users</code>.
-            </div>
-
+ <div class="login">
+    <div class="div">
+      <a href=index.html>
+  <header class="header">
+    <div class="textlogo">MovieVerse</div>
+    <img class="logomovieverse" src="assets/images/Login/logomovie.png"/>
+  </header>
+</a>
+  <main>
+    <div class="overlap">
+      <div class="main">
+        <div class="bem-vindo">
+          <div class="descbemvindo">Bem-Vindo</div>
+          <p class="desc1bemvindo">Estamos felizes por tê-lo de volta</p>
         </div>
-    </div>
-</div>
+        <div class="mail">
+          <div class="box">
+            <input type="text" id="Email" name="Endereço de Email" placeholder="Endereço de Email" class="descmail"/>
+            <img class="iconmail" src="assets/images/Login/mail.png" />
+          </div>
+        </div>
+        <div class="password">
+          <div class="box">
+            <input type="text" id="password" name="Password" placeholder="Password" class="descpassword"/>
+            <img class="iconlocker" src="assets/images/Login/cadeado.png"/>
+          </div>
+        </div>
+        <div class="proximo">
+          <div class="overlap-group">
+            <div class="boxproximo"></div>
+            <div id="submit_login" class="descproximo" >PRÓXIMO</div>
+          </div>
+        </div>
+        <a  id = "forget" href="">
+        <div class="descesqueceste">Esqueceste-te da palavra-passe?</div>
+        </a>
+        <?= Html::a('sddddd', Url::to(['site/register'])) ?>
+        <div class="registar">
+          <div  class="descregistar">Não tens Conta? Regista-te</div> 
+        </div>
+      </a>
+        <img class="logo1movieverse" src="assets/images/Login/logo1movie.png"/>
+      </div>
+  </main>
+  
+  <!-- Bootstrap JavaScript Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"
+    integrity="sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3" crossorigin="anonymous">
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.min.js"
+    integrity="sha384-7VPbUDkoPSGFnVtYi0QogXtr74QeVeeIs99Qfg5YCF+TidwNdjvaKZX19NZ/e6oz" crossorigin="anonymous">
+  </script>
+<script>
+
+    document.getElementById("submit_login").onclick = function(){
+            console.log("joel"); 
+            $.ajax({
+                url: '<?= Yii::$app->urlManager->createUrl(['site/login']) ?>',
+                method: 'POST',
+                data: { email: "jj@sapo", password :"1111"},
+                success: function(response) {
+                    // Handle the response, e.g., show success message or handle errors
+                    console.log(response);
+                },
+                error: function(xhr, status, error) {
+                    // Handle AJAX error
+                    console.error('Error:', error);
+                }
+            });
+    };
+   
+</script>
