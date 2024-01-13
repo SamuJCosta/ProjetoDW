@@ -330,3 +330,441 @@
     background-image: url(../assets/images/Homepage/poster-image-3.png);
     background-size: 100% 100%;
   }
+  .homepage-desktop .caractfilmes {
+    position: relative;
+    width: fit-content;
+    font-family: "DM Sans", Helvetica;
+    font-weight: 700;
+    color:  rgba(156, 163, 175, 1);
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .homepage-desktop .titulos {
+    position: relative;
+    width: 250px;
+    font-family: "DM Sans", Helvetica;
+    font-weight: 700;
+    color:  rgba(185, 28, 28, 1);
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .homepage-desktop .rating1 {
+    display: flex;
+    width: 250px;
+    align-items: flex-start;
+    justify-content: space-between;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .homepage-desktop .imdb1 {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .homepage-desktop .tomate1 {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .homepage-desktop .ratingmain {
+    position: relative;
+    width: fit-content;
+    font-family: "DM Sans", Helvetica;
+    font-weight: 400;
+    color:  rgba(185, 28, 28, 1);
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 12px;
+    white-space: nowrap;
+  }
+  
+  .homepage-desktop .batman {
+    background-image: url(../assets/images/Homepage/poster-image-2.png);
+    position: relative;
+    width: 250px;
+    height: 370px;
+    background-size: 100% 100%;
+  }
+  
+  .homepage-desktop .spiderman {
+    background-image: url(../assets/images/Homepage/poster-image-1.png);
+    position: relative;
+    width: 250px;
+    height: 370px;
+    background-size: 100% 100%;
+  }
+  
+  .homepage-desktop .dunkirk {
+    background-image: url(../assets/images/Homepage/poster-image.png);
+    position: relative;
+    width: 250px;
+    height: 370px;
+    background-size: 100% 100%;
+  }
+  
+  .homepage-desktop .novosfilmes {
+    height: 604px;
+    position: absolute;
+    width: 100%;
+    max-width: 1244px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 1400px;
+  }
+  
+  .homepage-desktop .atoresrelevantes {
+    height: 604px;
+    position: absolute;
+    width: 100%;
+    max-width: 1244px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 2100px;
+  }
+  
+  .homepage-desktop .picture1 {
+    position: relative;
+    width: 250px;
+    height: 370px;
+    background-image: url(../assets/images/Homepage/picture1.png);
+    background-size: 100% 100%;
+  }
+  
+  .homepage-desktop .picture-2 {
+    background-image: url(../assets/images/Homepage/picture2.png);
+    position: relative;
+    width: 250px;
+    height: 370px;
+    background-size: 100% 100%;
+  }
+  
+  .homepage-desktop .picture-3 {
+    background-image: url(../assets/images/Homepage/picture3.png);
+    position: relative;
+    width: 250px;
+    height: 370px;
+    background-size: 100% 100%;
+  }
+  
+  .homepage-desktop .picture-4 {
+    background-image: url(../assets/images/Homepage/picture4.png);
+    position: relative;
+    width: 250px;
+    height: 370px;
+    background-size: 100% 100%;
+  }
+  
+  .homepage-desktop .footer {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+    position: absolute;
+    top: 2900px;
+    background-color: transparent;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .homepage-desktop .social {
+    display: inline-flex;
+    align-items: center;
+    gap: 48px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .homepage-desktop .socialimg {
+    height: 27.43px;
+    position: relative;
+    width: 24px;
+  }
+  
+  .homepage-desktop .links {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 48px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .homepage-desktop .cpf {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "DM Sans", Helvetica;
+    font-weight: 700;
+    color:  rgba(185, 28, 28, 1);
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .homepage-desktop .autores {
+    position: relative;
+    width: fit-content;
+    font-family: "DM Sans", Helvetica;
+    font-weight: 700;
+    color: rgba(107, 114, 128, 1);
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+
+
+  .login {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+  }
+  
+  .login .div {
+    background-color: #ffffff;
+    width: 1440px;
+    height: 100%;
+    position: relative;
+  }
+  
+  .login .header {
+    position: absolute;
+    width: 219px;
+    height: 50px;
+    top: 0;
+    left: 0;
+    background-color: transparent;
+  }
+  
+  .login .textlogo {
+    position: absolute;
+    width: 148px;
+    top: 7px;
+    left: 69px;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #000000;
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login .logomovieverse {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+  }
+  
+  .login .overlap {
+    position: absolute;
+    width: 1355px;
+    height: 672px;
+    top: 53px;
+    left: 77px;
+  }
+  
+  .login .main {
+    position: absolute;
+    width: 1243px;
+    height: 635px;
+    top: 37px;
+    left: 137px;
+  }
+  
+  .login .registar {
+    position: absolute;
+    width: 434px;
+    height: 33px;
+    top: 552px;
+    left: 5px;
+  }
+  
+  .login .descregistar {
+    position: absolute;
+    width: 301px;
+    top: 0;
+    left: 235px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #1c1c1c;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login .descesqueceste {
+    position: absolute;
+    width: 286px;
+    top: 516px;
+    left: 223px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #1c1c1c;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login .proximo {
+    position: absolute;
+    width: 439px;
+    height: 61px;
+    top: 429px;
+    left: 113px;
+  }
+  
+  .login .overlap-group {
+    position: relative;
+    width: 437px;
+    height: 61px;
+    border-radius: 13px;
+  }
+  
+  .login .boxproximo {
+    position: absolute;
+    width: 437px;
+    height: 61px;
+    top: 0;
+    left: 21px;
+    background-color: #1c1c1c;
+    border-radius: 13px;
+  }
+  
+  .login .descproximo {
+    position: absolute;
+    width: 70px;
+    top: 20px;
+    left: 208px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login .password {
+    position: absolute;
+    width: 439px;
+    height: 61px;
+    top: 341px;
+    left: 138px;
+  }
+  
+  .login .box {
+    position: relative;
+    width: 437px;
+    height: 61px;
+    background-color: #f2f2f2;
+    border-radius: 13px;
+  }
+  
+  .login .descpassword {
+    position: absolute;
+    width: 200px;
+    top: 20px;
+    left: 56px;
+    font-family: "Poppins-Regular", Helvetica;
+    font-weight: 400;
+    color: #1c1c1c;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+    border: none;
+    background-color: #f2f2f2;
+  }
+  
+  .login .iconlocker {
+    left: 15px;
+      position: absolute;
+      width: 20px;
+      height: 24px;
+      top: 16px;
+  }
+  
+  .login .mail {
+    position: absolute;
+    width: 439px;
+    height: 61px;
+    top: 253px;
+    left: 135px;
+  }
+  
+  .login .descmail {
+    position: absolute;
+    width: 250px;
+    top: 20px;
+    left: 55px;
+    font-family: "Poppins-Regular", Helvetica;
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+    border: none;
+    background-color: #f2f2f2;
+  }
+  
+  .login .iconmail {
+    left: 15px;
+    position: absolute;
+    width: 25px;
+    height: 28px;
+    top: 16px;
+  }
+  
+  .login .bem-vindo {
+    position: absolute;
+    width: 514px;
+    height: 129px;
+    top: 97px;
+    left: 5px;
+  }
+  
+  .login .descbemvindo {
+    position: absolute;
+    width: 400px;
+    top: -15px;
+    left: 107px;
+    font-family: "Smooch Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #1c1c1c;
+    font-size: 94px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+  }
+  
+  .login .desc1bemvindo {
+    position: absolute;
+    width: 278px;
+    top: 105px;
+    left: 224px;
+    font-family: "Poppins-Regular", Helvetica;
+    font-weight: 400;
+    color: #1c1c1c;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login .logo1movieverse {
+    position: absolute;
+    width: 530px;
+    height: 530px;
+    top: 50px;
+    left: 720px;
+    object-fit: cover;
+  }
