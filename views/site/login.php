@@ -14,12 +14,10 @@ $this->params['breadcrumbs'][] = $this->title;
 ?>
  <div class="login">
     <div class="div">
-      <a href=index.html>
   <header class="header">
     <div class="textlogo">MovieVerse</div>
     <img class="logomovieverse" src="../images/Login/logomovie.png"/>
   </header>
-</a>
   <main>
     <div class="overlap">
       <div class="main">
@@ -45,10 +43,10 @@ $this->params['breadcrumbs'][] = $this->title;
             <div id="submit_login" class="descproximo" >PRÓXIMO</div>
           </div>
         </div>
-        <a  id = "forget" href="">
+        <a  id = "forget" href=<?= Url::to(['site/recover']) ?>>
         <div class="descesqueceste">Esqueceste-te da palavra-passe?</div>
         </a>
-        <?= Html::a('sddddd', Url::to(['site/register'])) ?>
+        <a  id = "register" href=<?= Url::to(['site/register']) ?>>
         <div class="registar">
           <div  class="descregistar">Não tens Conta? Regista-te</div> 
         </div>
