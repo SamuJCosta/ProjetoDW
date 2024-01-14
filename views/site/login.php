@@ -17,7 +17,7 @@ $this->params['breadcrumbs'][] = $this->title;
       <a href=index.html>
   <header class="header">
     <div class="textlogo">MovieVerse</div>
-    <img class="logomovieverse" src="assets/images/Login/logomovie.png"/>
+    <img class="logomovieverse" src="../images/Login/logomovie.png"/>
   </header>
 </a>
   <main>
@@ -29,14 +29,14 @@ $this->params['breadcrumbs'][] = $this->title;
         </div>
         <div class="mail">
           <div class="box">
-            <input type="text" id="Email" name="Endereço de Email" placeholder="Endereço de Email" class="descmail"/>
-            <img class="iconmail" src="assets/images/Login/mail.png" />
+            <input type="text" id="email" name="Endereço de Email" placeholder="Endereço de Email" class="descmail"/>
+            <img class="iconmail" src="../images/Login/mail.png" />
           </div>
         </div>
         <div class="password">
           <div class="box">
             <input type="text" id="password" name="Password" placeholder="Password" class="descpassword"/>
-            <img class="iconlocker" src="assets/images/Login/cadeado.png"/>
+            <img class="iconlocker" src="../images/Login/cadeado.png"/>
           </div>
         </div>
         <div class="proximo">
@@ -53,7 +53,7 @@ $this->params['breadcrumbs'][] = $this->title;
           <div  class="descregistar">Não tens Conta? Regista-te</div> 
         </div>
       </a>
-        <img class="logo1movieverse" src="assets/images/Login/logo1movie.png"/>
+        <img class="logo1movieverse" src="../images/Login/logo1movie.png"/>
       </div>
   </main>
   
@@ -69,10 +69,12 @@ $this->params['breadcrumbs'][] = $this->title;
 
     document.getElementById("submit_login").onclick = function(){
             console.log("joel"); 
+            var email = document.getElementById("email").value;
+            var password = document.getElementById("password").value;
             $.ajax({
-                url: '<?= Yii::$app->urlManager->createUrl(['site/login']) ?>',
+                url: '<?= Yii::$app->urlManager->createUrl(['site/submitlogin']) ?>',
                 method: 'POST',
-                data: { email: "jj@sapo", password :"1111"},
+                data: { email: email, password :password},
                 success: function(response) {
                     // Handle the response, e.g., show success message or handle errors
                     console.log(response);
