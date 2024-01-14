@@ -9,6 +9,8 @@ use yii\bootstrap5\Breadcrumbs;
 use yii\bootstrap5\Html;
 use yii\bootstrap5\Nav;
 use yii\bootstrap5\NavBar;
+use yii\helpers\Url;
+
 
 AppAsset::register($this);
 
@@ -19,6 +21,7 @@ $this->registerMetaTag(['name' => 'description', 'content' => $this->params['met
 $this->registerMetaTag(['name' => 'keywords', 'content' => $this->params['meta_keywords'] ?? '']);
 $this->registerLinkTag(['rel' => 'icon', 'type' => 'image/x-icon', 'href' => Yii::getAlias('@web/favicon.ico')]);
 $action = isset($this->params['action']) ? $this->params['action'] : '';
+$session = isset($this->params['session']) ? $this->params['session'] : '';
 ?>
 <?php $this->beginPage() ?>
 <!DOCTYPE html>
@@ -36,31 +39,39 @@ $action = isset($this->params['action']) ? $this->params['action'] : '';
       <div class="overlap-group">
         <header class="header">
           <div class="logo">
-            <img class="logoimg" src="assets/images/Homepage/logomovie.png" />
+            <img class="logoimg" src="images/Homepage/logomovie.png" />
             <div class="desclogo">MovieVerse</div>
           </div>
           <div class="navbar">
             <div class="search">
               <input type="text" id="searchtext" name="O que quer ver?" placeholder="O que quer ver?" class="searchtext" />
-              <img class="searchimg" src="assets/images/Homepage/Iconsearch.png" />
+              <img class="searchimg" src="images/Homepage/Iconsearch.png" />
             </div>
-            <a href=login.html>
-            <div class="signin">
-              <div class="descsignin">Sign in</div> 
-            </div>
+            <?php if ( !$session ): ?>
+              <a href=<?= Url::to(['site/login'])  ?>>
+              <div class="signin">
+                <div class="descsignin">Sign in</div> 
+              </div>
+            <?php endif ?>
+            <?php if ( $session): ?>
+              <a href=<?= Url::to(['site/logout'])  ?>>
+              <div class="signin">
+                <div class="descsignin">Log out</div> 
+              </div>
+            <?php endif ?>
            </a>
-            <div class="sidebarcircle"><img class="sidebar" src="assets/images/Homepage/sidebar.png" /></div>
+            <div class="sidebarcircle"><img class="sidebar" src="images/Homepage/sidebar.png"/></div>
           </a>
           </div>
           <div class="titlefilme">
             <p class="p">John Wick 3 : Parabellum</p>
             <div class="rating">
               <div class="imdb">
-                <img class="imdbimg" src="assets/images/Homepage/imdb.png"/>
+                <img class="imdbimg" src="images/Homepage/imdb.png"/>
                 <div class="ratingheader">86.0 / 100</div>
               </div>
               <div class="tomate">
-                <img class="tomateimg" src="assets/images/Homepage/tomate.png" />
+                <img class="tomateimg" src="images/Homepage/tomate.png" />
                 <div class="ratingheader">97%</div>
               </div>
             </div>
@@ -70,7 +81,7 @@ $action = isset($this->params['action']) ? $this->params['action'] : '';
             </p>
             <a href="https://www.youtube.com/watch?v=19ikl8vy4zs&t=2s" target="_blank" rel="noopener noreferrer">
               <div class="button">
-                <img class="buttonplay" src="assets/images/Homepage/youtube-logo.png"/>
+                <img class="buttonplay" src="images/Homepage/youtube-logo.png"/>
                 <div class="ver-trailer">VER TRAILER</div>
               </div></a>
           </div>
@@ -78,6 +89,9 @@ $action = isset($this->params['action']) ? $this->params['action'] : '';
     <?= $content ?>
 <?php endif ?>
 <?php if ( $action === 'login'): ?>
+  <?= $content ?>
+<?php endif ?>
+<?php if ( $action === 'register'): ?>
   <?= $content ?>
 <?php endif ?>
 <!--
