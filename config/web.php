@@ -49,7 +49,10 @@ $config = [
             'showScriptName' => false,
             'rules' => [
                 'site/index' => 'site/index',
-                'site/login' => 'site/login'
+                'site/login' => 'site/login',
+                'site/logout' => 'site/logout',
+                'site/submitlogin' => 'site/submitlogin',
+                'site/submitregisto' => 'site/submitregisto'
             ],
         ],
         
