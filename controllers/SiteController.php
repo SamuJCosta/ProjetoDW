@@ -23,7 +23,7 @@ class SiteController extends Controller
                 'only' => ['logout', 'login'],
                 'rules' => [
                     [
-                        'actions' => ['logout', 'login', 'register'],
+                        'actions' => ['logout', 'login', 'register', 'submitlogin', 'submitregisto'],
                         'allow' => true,
                         'roles' => ['?'],
                     ],
@@ -32,8 +32,9 @@ class SiteController extends Controller
             'verbs' => [
                 'class' => VerbFilter::class,
                 'actions' => [
-                    'logout' => ['post'],
+                    'logout' => ['get'],
                     'login' => ['post'],
+                    'login' => ['get']
                 ],
             ],
         ];
@@ -61,46 +62,48 @@ class SiteController extends Controller
      * @return string
      */
     public function actionIndex()
-    {
-        if(!isset(Yii::$app->user->isGuest)){
+    {                $this->view->params['session'] = 'true';
+        $session = Yii::$app->session;
+        $session->open();
+        $user_logged = $session->get('user_id');
+        $session->close();
+
+        if( $user_logged ) {
+            $this->view->params['session'] = true;
+        } else{
+            $this->view->params['session'] = false ;
+        }
+
             $this->view->params['action'] = 'index';
             echo "index"; 
             echo Yii::$app->user->isGuest; 
     
             return $this->render('index');
- 
-        } else {
-            $this->view->params['action'] = 'login';
-            return $this->render('login');
-        }
+
  
 
     }
 
-    /**
-     * Login action.
-     *
-     * @return Response|string
-     */
+    public function actionSubmitlogin()
+    {   
+        $model = new LoginForm(); 
 
-     /*
-    public function actionLogin()
-    {
-        if (!Yii::$app->user->isGuest) {
-            return $this->goHome();
-        }
+        echo "login"; 
+        $this->view->params['action'] = 'login';
+        $password = Yii::$app->request->post('password');
+        $email = Yii::$app->request->post('email');
+            if( $model->login( $password, $email) ) {
+                $this->view->params['action'] = 'index';
+                $this->view->params['session'] = 'true';
+                $session = Yii::$app->session;
+                $session->open();
+                $session->set('user_id', true);
+                $session->close();
 
-        $model = new LoginForm();
-        if ($model->load(Yii::$app->request->post()) && $model->login()) {
-            return $this->goBack();
-        }
-
-        $model->password = '';
-        return $this->render('login', [
-            'model' => $model,
-        ]);
+                return $this->redirect(['/']);
+            }
     }
-*/
+
     public function actionLogin()
     {   
         $model = new LoginForm(); 
@@ -111,18 +114,20 @@ class SiteController extends Controller
         $email = Yii::$app->request->post('email');
             if( $model->login( $password, $email) ) {
                 return $this->render('index');
+            } else {
+                echo "heeeeeeeeeeeeeeeeeeee"; 
+                $this->view->params['action'] = 'login';
+                return $this->render('login');
             }
-        /*
-        return $this->render('login', [
-            'model' => $model,
-        ]);
-        */
+        
+
     }
 
     public function actionRegister()
     {       
         echo "register"; 
-        return $this->render('about');
+        $this->view->params['action'] = 'register';
+        return $this->render('register');
     }
 
     /**
@@ -132,36 +137,32 @@ class SiteController extends Controller
      */
     public function actionLogout()
     {
-        Yii::$app->user->logout();
+        $session = Yii::$app->session;
+        $session->open();
+        $session->set('user_id', false);
+        $session->close();
 
-        return $this->goHome();
+        return $this->redirect(['/']);
     }
 
-    /**
-     * Displays contact page.
-     *
-     * @return Response|string
-     */
-    public function actionContact()
-    {
-        $model = new ContactForm();
-        if ($model->load(Yii::$app->request->post()) && $model->contact(Yii::$app->params['adminEmail'])) {
-            Yii::$app->session->setFlash('contactFormSubmitted');
+    public function actionSubmitregisto()
+    {   
+        $model = new LoginForm(); 
+        $password = Yii::$app->request->post('password');
+        $email = Yii::$app->request->post('email');
+        $nome = Yii::$app->request->post('nome');
+        $nome_ultimo = Yii::$app->request->post('nome_ultimo');
+            
+            if( $model->create_user( $password, $email, $nome, $nome_ultimo) ) {
+                $this->view->params['action'] = 'index';
+                $this->view->params['session'] = 'true';
+                $session = Yii::$app->session;
+                $session->open();
+                $session->set('user_id', true);
+                $session->close();
 
-            return $this->refresh();
-        }
-        return $this->render('contact', [
-            'model' => $model,
-        ]);
+                return $this->redirect(['/']);
+            }
     }
+}   
 
-    /**
-     * Displays about page.
-     *
-     * @return string
-     */
-    public function actionAbout()
-    {
-        return $this->render('about');
-    }
-}

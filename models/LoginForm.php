@@ -3,37 +3,17 @@
 namespace app\models;
 
 use Yii;
-use yii\base\Model;
+use yii\db\Query;
 
 /**
  * LoginForm is the model behind the login form.
  *
- * @property-read User|null $user
+ * @property-read user|null $user
  *
  */
-class LoginForm extends Model
+class LoginForm 
 {
-    public $username;
-    public $password;
-    public $rememberMe = true;
 
-    private $_user = false;
-
-
-    /**
-     * @return array the validation rules.
-     */
-    public function rules()
-    {
-        return [
-            // username and password are both required
-            [['username', 'password'], 'required'],
-            // rememberMe must be a boolean value
-            ['rememberMe', 'boolean'],
-            // password is validated by validatePassword()
-            ['password', 'validatePassword'],
-        ];
-    }
 
     /**
      * Validates the password.
@@ -59,23 +39,28 @@ class LoginForm extends Model
      */
     public function login( $pass , $email)
     {       
-        echo "herelogin"; 
-        echo("dadassssssss");
-        //return false;
+        echo "herelogin".$email; 
+        echo("dadassssssss".$pass);
+        $users = Yii::$app->db->createCommand('SELECT * FROM user WHERE email = :email  and password = :password' , [':email' => $email, ':password' => $pass])->queryAll();
+        echo json_encode($users); 
+        if($users) return true; 
+        return false;
     }
 
-    /**
-     * Finds user by [[username]]
-     *
-     * @return User|null
-     */
-    public function getUser()
-    {   
-        echo "here"; 
-        if ($this->_user === false) {
-            $this->_user = User::findByUsername($this->username);
-        }
+    public function create_user($pass , $email, $nome, $nome_ultimo)
+    {       
 
-        return $this->_user;
+        $user = Yii::$app->db->createCommand('SELECT * FROM user WHERE email = :email' , [':email' => $email])->queryAll();
+
+        // se email nao existir então criar o user
+        if(!$user)  {
+            $result = Yii::$app->db->createCommand()->insert('usuario', [
+                "email" => $email,
+                "palavrapasse" => $pass,
+                "primeironome" => $nome,
+                "ultimonome" => $nome,
+            ])->execute();
+        } 
+        return false;
     }
 }
