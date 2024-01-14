@@ -28,7 +28,7 @@
     top: 0;
     left: 0;
     background-color: transparent;
-    background-image: url(../assets/images/Homepage/poster.png);
+    background-image: url(../images/Homepage/poster.png);
     background-size: cover;
     background-position: 50% 50%;
   }
@@ -327,9 +327,10 @@
     position: relative;
     width: 250px;
     height: 370px;
-    background-image: url(../assets/images/Homepage/poster-image-3.png);
+    background-image: url(../images/Homepage/poster-image-3.png);
     background-size: 100% 100%;
   }
+  
   .homepage-desktop .caractfilmes {
     position: relative;
     width: fit-content;
@@ -390,7 +391,7 @@
   }
   
   .homepage-desktop .batman {
-    background-image: url(../assets/images/Homepage/poster-image-2.png);
+    background-image: url(../images/Homepage/poster-image-2.png);
     position: relative;
     width: 250px;
     height: 370px;
@@ -398,7 +399,7 @@
   }
   
   .homepage-desktop .spiderman {
-    background-image: url(../assets/images/Homepage/poster-image-1.png);
+    background-image: url(../images/Homepage/poster-image-1.png);
     position: relative;
     width: 250px;
     height: 370px;
@@ -406,7 +407,7 @@
   }
   
   .homepage-desktop .dunkirk {
-    background-image: url(../assets/images/Homepage/poster-image.png);
+    background-image: url(../images/Homepage/poster-image.png);
     position: relative;
     width: 250px;
     height: 370px;
@@ -437,12 +438,12 @@
     position: relative;
     width: 250px;
     height: 370px;
-    background-image: url(../assets/images/Homepage/picture1.png);
+    background-image: url(../images/Homepage/picture1.png);
     background-size: 100% 100%;
   }
   
   .homepage-desktop .picture-2 {
-    background-image: url(../assets/images/Homepage/picture2.png);
+    background-image: url(../images/Homepage/picture2.png);
     position: relative;
     width: 250px;
     height: 370px;
@@ -450,7 +451,7 @@
   }
   
   .homepage-desktop .picture-3 {
-    background-image: url(../assets/images/Homepage/picture3.png);
+    background-image: url(../images/Homepage/picture3.png);
     position: relative;
     width: 250px;
     height: 370px;
@@ -458,7 +459,7 @@
   }
   
   .homepage-desktop .picture-4 {
-    background-image: url(../assets/images/Homepage/picture4.png);
+    background-image: url(../images/Homepage/picture4.png);
     position: relative;
     width: 250px;
     height: 370px;
@@ -768,3 +769,304 @@
     left: 720px;
     object-fit: cover;
   }
+
+
+  .registo {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+  }
+  
+  .registo .div {
+    background-color: #ffffff;
+    width: 1440px;
+    height: 100%;
+    position: relative;
+  }
+
+  .registo .header {
+    position: absolute;
+    width: 216px;
+    height: 50px;
+    top: 0;
+    left: 0;
+    background-color: transparent;
+  }
+  
+  .registo .textlogo {
+    position: absolute;
+    width: 148px;
+    top: 12px;
+    left: 66px;
+    font-family: "DM Sans", Helvetica;
+    font-weight: 700;
+    color: #000000;
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+  }
+  
+  .registo .logomovieverse {
+    width: 50px;
+    height: 50px;
+    left: 0;
+    position: absolute;
+    top: 0;
+    object-fit: cover;
+  }
+  
+  .registo .overlap {
+    position: absolute;
+    width: 1366px;
+    height: 660px;
+    top: 19px;
+    left: 37px;
+  }
+  
+  .registo .main {
+    position: absolute;
+    width: 1366px;
+    height: 635px;
+    top: 25px;
+    right: 70px;
+  }
+  
+  .registo .logo1movieverse {
+    width: 530px;
+    height: 530px;
+    left: 940px;
+    position: absolute;
+    top: 70px;
+    object-fit: cover;
+  }
+
+  .registo .criar-a-sua-conta {
+    position: absolute;
+    width: 650px;
+    height: 124px;
+    top: 96px;
+    left: 0;
+  }
+  
+  .registo .desccriarconta {
+    position: absolute;
+    width: 646px;
+    top: -54px;
+    left: 190px;
+    font-family: "Smooch Sans", Helvetica;
+    color: #1c1c1c;
+    font-size: 91px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+  }
+  
+  .registo .desc1 {
+    position: absolute;
+    width: 499px;
+    top: 69px;
+    left: 310px;
+    font-family: "Poppins", Helvetica;
+    font-weight: 400;
+    color: #1c1c1c;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+
+  .registo .primeiro-nome {
+    position: absolute;
+    width: 289px;
+    height: 54px;
+    top: 226px;
+    left: 220px;
+  }
+
+  .registo .box {
+    position: relative;
+    width: 306px;
+    height: 54px;
+    background-color: #f2f2f2;
+    border-radius: 13px;
+  }
+  
+  .registo .descprimeironome {
+    position: absolute;
+    width: 216px;
+    top: 18px;
+    left: 58px;
+    font-family: "Poppins", Helvetica;
+    font-weight: 400;
+    color: #1c1c1c;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+    background-color: #f2f2f2;
+    border: none;
+  }
+
+  .registo .iconuser {
+    top: 16px;
+    left: 16px;
+    position: absolute;
+    width: 19px;
+    height: 24px;
+  }
+
+  .registo .ultimo-nome {
+    position: absolute;
+    width: 289px;
+    height: 54px;
+    top: 226px;
+    left: 553px
+  }
+  
+  .registo .descultimonome {
+    position: absolute;
+    width: 216px;
+    top: 18px;
+    left: 53px;
+    font-family: "Poppins", Helvetica;
+    font-weight: 400;
+    color: #1c1c1c;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+    border: none;
+    background-color: #f2f2f2;
+  }
+
+  .registo .email {
+    position: absolute;
+    width: 466px;
+    height: 54px;
+    top: 312px;
+    left: 148px;
+  }
+  
+  .registo .boxemail {
+    position: relative;
+    width: 464px;
+    height: 54px;
+    background-color: #f2f2f2;
+    border-radius: 13px;
+  }
+  
+  .registo .descemail {
+    position: absolute;
+    width: 250px;
+    top: 19px;
+    left: 56px;
+    font-family: "Poppins", Helvetica;
+    font-weight: 400;
+    color: #1c1c1c;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+    border: none;
+    background-color: #f2f2f2;
+  }
+
+  .registo .password {
+    position: absolute;
+    width: 297px;
+    height: 54px;
+    top: 372px;
+    left: 149px;
+  }
+  
+  .registo .descpassword {
+    position: absolute;
+    width: 231px;
+    top: 18px;
+    left: 56px;
+    font-family: "Poppins", Helvetica;
+    font-weight: 400;
+    color: #1c1c1c;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+    background-color: #f2f2f2;
+    border: none;
+  }
+
+  .registo .iconlocker {
+    width: 22px;
+    position: absolute;
+    height: 25px;
+    top: 15px;
+    left: 15px;
+  }
+
+  .registo .confirmar-password {
+    position: absolute;
+    width: 308px;
+    height: 54px;
+    top: 371px;
+    left: 485px; 
+  }
+  
+  .registo .descconfirmarpassword {
+    position: absolute;
+    width: 203px;
+    top: 18px;
+    left: 56px;
+    font-family: "Poppins", Helvetica;
+    font-weight: 400;
+    color: #1c1c1c;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: normal;
+    background-color: #f2f2f2;
+    border: none;
+  }
+
+  .registo .termos {
+    position: absolute;
+    width: 584px;
+    top: 445px;
+    left: 153px;
+    font-family: "Poppins", Helvetica;
+    font-weight: 700;
+    color: #000000;
+    font-size: 12px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+
+  .registo .criar-conta {
+    top: 498px;
+    left: 250px;
+    position: relative;
+    width: 432px;
+    height: 54px;
+    background-color: #1c1c1c;
+    border-radius: 13px;
+  }
+  
+  .registo .desc1criarconta {
+    position: absolute;
+    width: 99px;
+    top: 18px;
+    left: 172px;
+    font-family: "Poppins", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+
+  
+
+  
+
+  
+
+  
+
+  
