@@ -13,12 +13,10 @@ $this->params['breadcrumbs'][] = $this->title;
 ?>
    <div class="registo">
         <div class="div">
-          <a href=index.html>
   <header class="header">
     <div class="textlogo">MovieVerse</div>
     <img class="logomovieverse" src="../images/Registo/logomovie.png" />
   </header>
-</a>
   <main>
     <div class="overlap">
         <div class="main">

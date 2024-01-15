@@ -16,10 +16,8 @@ $session = isset($this->params['session']) ? $this->params['session'] : '';
   <header class="header">
     <div class="navbar">
       <div class="logo">
-        <a href="index.html">
           <img class="logoimg" src="../images/Filme/logomovie.png" />
           <div class="desclogo">MovieVerse</div>
-        </a>
       </div>
       <div class="search">
         <input type="text" id="searchtext" name="O que quer ver?" placeholder="O que quer ver?" class="searchtext" />

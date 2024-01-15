@@ -11,12 +11,10 @@ use yii\helpers\Html;
 ?>
    <div class="carrinho">
         <div class="div">
-          <a href=index.html>
   <header class="header">
     <img class="logomovieverse" src="../images/Carrinho/logomovie.png" />
     <div class="textlogo">MovieVerse</div>
   </header>
-</a>
   <main>
     <div class="main">
       <div class="informacoes">

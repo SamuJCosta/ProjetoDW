@@ -11,12 +11,10 @@ use yii\captcha\Captcha;
 ?>
 <div class="recupera">
     <div class="div">
-      <a href=index.html>
   <header class="header">
     <div class="textlogo">MovieVerse</div>
     <img class="logomovieverse" src="../images/recupera/logomovie.png"/>
   </header>
-</a>
   <main>
     <div class="overlap">
       <div class="main">
