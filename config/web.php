@@ -52,7 +52,9 @@ $config = [
                 'site/login' => 'site/login',
                 'site/logout' => 'site/logout',
                 'site/submitlogin' => 'site/submitlogin',
-                'site/submitregisto' => 'site/submitregisto'
+                'site/submitregisto' => 'site/submitregisto',
+                'site/filme' => 'site/filme',
+                'site/checkout' => 'site/checkout'
             ],
         ],
         
