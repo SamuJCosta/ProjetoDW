@@ -58,7 +58,7 @@ class LoginForm
                 "ultimonome" => $nome,
             ])->execute();
         } 
-        return false;
+        return true;
     }
 
 
