@@ -39,11 +39,8 @@ class LoginForm
      */
     public function login( $pass , $email)
     {       
-        echo "herelogin".$email; 
-        echo("dadassssssss".$pass);
-        $users = Yii::$app->db->createCommand('SELECT * FROM user WHERE email = :email  and password = :password' , [':email' => $email, ':password' => $pass])->queryAll();
-        echo json_encode($users); 
-        if($users) return true; 
+        $user = Yii::$app->db->createCommand('SELECT * FROM usuario WHERE email = :email  and palavrapasse = :password' , [':email' => $email, ':password' => $pass])->queryAll(); 
+        if($user) return $user; 
         return false;
     }
 
@@ -61,6 +58,33 @@ class LoginForm
                 "ultimonome" => $nome,
             ])->execute();
         } 
-        return false;
+        return true;
+    }
+
+
+    public function getMovies()
+    {       
+        $movies = Yii::$app->db->createCommand('SELECT * FROM filmes')->queryAll();
+        return $movies;
+    }
+
+    
+    public function getMovieById($id)
+    {       
+        $movie = Yii::$app->db->createCommand('SELECT * FROM filmes WHERE idfilmes = :id' , [':id' => $id])->queryAll();
+        return $movie;
+    }
+
+    public function getAtoresById($id_movie)
+    {       
+        $atores = Yii::$app->db->createCommand('SELECT * FROM atores WHERE idfilme = :id' , [':id' => $id_movie])->queryAll();
+        return $atores;
+    }
+
+    public function saveCar( $id, $user_id)  {
+        $result = Yii::$app->db->createCommand()->insert('carrinho', [
+            "idusuario" => $user_id,
+            "idfilmes" => $id,
+        ])->execute();
     }
 }
