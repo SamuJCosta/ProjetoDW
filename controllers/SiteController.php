@@ -23,7 +23,7 @@ class SiteController extends Controller
                 'only' => ['logout', 'login'],
                 'rules' => [
                     [
-                        'actions' => ['logout', 'login', 'register', 'submitlogin', 'submitregisto'],
+                        'actions' => ['logout', 'login', 'register', 'submitlogin', 'submitregisto', 'submitcheckout','filme', 'checkout', 'recover'],
                         'allow' => true,
                         'roles' => ['?'],
                     ],
@@ -62,7 +62,7 @@ class SiteController extends Controller
      * @return string
      */
     public function actionIndex()
-    {                $this->view->params['session'] = 'true';
+    {   $this->view->params['session'] = 'true';
         $session = Yii::$app->session;
         $session->open();
         $user_logged = $session->get('user_id');
@@ -74,30 +74,28 @@ class SiteController extends Controller
             $this->view->params['session'] = false ;
         }
 
-            $this->view->params['action'] = 'index';
-            echo "index"; 
-            echo Yii::$app->user->isGuest; 
-    
-            return $this->render('index');
+        $this->view->params['action'] = 'index';
 
- 
+        $model = new LoginForm(); 
+        $movies = $model->getMovies(); 
 
+        $this->view->params['movies'] = $movies;
+        return $this->render('index');
     }
 
     public function actionSubmitlogin()
     {   
-        $model = new LoginForm(); 
-
-        echo "login"; 
+        $model = new LoginForm();  
         $this->view->params['action'] = 'login';
         $password = Yii::$app->request->post('password');
         $email = Yii::$app->request->post('email');
-            if( $model->login( $password, $email) ) {
+        $result = $model->login( $password, $email); 
+            if( $result )  {
                 $this->view->params['action'] = 'index';
-                $this->view->params['session'] = 'true';
+                $this->view->params['session'] = true; 
                 $session = Yii::$app->session;
                 $session->open();
-                $session->set('user_id', true);
+                $session->set('user_id', $result[0]['idusuario']);
                 $session->close();
 
                 return $this->redirect(['/']);
@@ -107,15 +105,12 @@ class SiteController extends Controller
     public function actionLogin()
     {   
         $model = new LoginForm(); 
-
-        echo "login"; 
         $this->view->params['action'] = 'login';
         $password = Yii::$app->request->post('password');
         $email = Yii::$app->request->post('email');
             if( $model->login( $password, $email) ) {
                 return $this->render('index');
             } else {
-                echo "heeeeeeeeeeeeeeeeeeee"; 
                 $this->view->params['action'] = 'login';
                 return $this->render('login');
             }
@@ -125,7 +120,6 @@ class SiteController extends Controller
 
     public function actionRegister()
     {       
-        echo "register"; 
         $this->view->params['action'] = 'register';
         return $this->render('register');
     }
@@ -163,6 +157,55 @@ class SiteController extends Controller
 
                 return $this->redirect(['/']);
             }
+    }
+
+
+    public function actionFilme()
+    {   
+        $this->view->params['action'] = 'filme';
+        $id=  Yii::$app->request->get('id');
+        $model = new LoginForm(); 
+        $movie = $model->getMovieById($id); 
+        $atores = $model->getAtoresById($id);
+        $session = Yii::$app->session;
+        $session->open();
+        $user_logged = $session->get('user_id');
+        $session->close();
+        if($user_logged) {
+            $this->view->params['session'] = true;
+        }
+        $this->view->params['movie'] = $movie;
+        $this->view->params['atores'] = $atores;
+        return $this->render('filme');
+    }
+
+    public function actionCheckout()
+    {   
+        $this->view->params['action'] = 'checkout';
+        $id=  Yii::$app->request->get('id');
+        $model = new LoginForm(); 
+        $movie = $model->getMovieById($id);
+        $this->view->params['movie'] = $movie;
+        return $this->render('checkout');
+    }
+
+    public function actionRecover()
+    {       
+        $this->view->params['action'] = 'recover';
+        return $this->render('recover');
+    }
+    
+
+    public function actionSubmitcheckout()
+    {   
+        $model = new LoginForm(); 
+        $id = Yii::$app->request->post('filme');
+        $session = Yii::$app->session;
+        $session->open();
+        $user_logged = $session->get('user_id');
+        $session->close();
+        $model->saveCar($id, $user_logged);
+        return $this->redirect(['/']);
     }
 }   
 
