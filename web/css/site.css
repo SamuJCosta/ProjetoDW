@@ -1062,11 +1062,928 @@
   
 
   
-
+  .filme {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .filme .overlap-group-wrapper {
+    background-color: #ffffff;
+    width: 100%;
+    height: 3291px;
+    position: relative;
+  }
+  
+  .filme .overlap-group-equalizer {
+    background-image: url(../images/Filme/image-5.png);
+    background-size: cover;
+    background-position: 50% 50%;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+  }
+  
+  .filme .header {
+    position: absolute;
+    width: 100%;
+    height: 45px;
+    top: 16px;
+    background-color: transparent;
+  }
+  
+  .filme .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 24px;
+    position: absolute;
+    top: 15px;
+    left: 95px;
+  }
+  
+  .filme .logoimg {
+    position: absolute;
+    width: 50px;
+    height: 45px;
+    top: -15px;
+    left: 0;
+    object-fit: cover;
+  }
+  
+  .filme .desclogo {
+    position: absolute;
+    width: 182px;
+    top: -4px;
+    left: 63px;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: 24px;
+  }
+  
+  .filme .navbar {
+    position: absolute;
+    width: 100%;
+    height: 80px;
+    top: 0;
+    left: 0;
+  }
+  
+  .filme .search {
+    display: flex;
+    width: 30%;
+    align-items: center;
+    padding: 6px 10px;
+    position: absolute;
+    top: 0px;
+    border-radius: 6px;
+    border: 2px solid;
+    border-color: rgba(209, 213, 219, 1);
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .filme .searchtext, #searchtext::placeholder {
+    position: relative;
+    width: 300px;
+    font-family: "DM Sans", Helvetica;
+    font-weight: 400;
+    color: white;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+    background-color: transparent;
+    border: none;
+  }
+  
+  .filme .searchimg {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    left: auto;
+    right: 20px;
+  }
+  
+  .filme .signin {
+    display: inline-flex;
+    align-items: center;
+    gap: 27px;
+    position: absolute;
+    top: 100px;
+    right: 95px;
+  }
+  
+  .filme .descsignin {
+    position: absolute;
+    top: -94px;
+    left: -53px;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+    width: fit-content;
+  }
+  
+  .filme .sidebarcircle {
+    position: relative;
+    left: -47px;
+    width: 36px;
+    height: 36px;
+    background-color: rgba(190, 18, 60, 1);
+    border-radius: 18px;
+    top: -22px;
+  }
+  
+  .filme .sidebar {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 6px;
+    left: 6px;
+  }
+  
+  .filme .main {
+    position: absolute;
+    width: 1268px;
+    height: 2813px;
+    top: 154px;
+    left: 76px;
+  }
+  
+  .filme .descricao {
+    display: inline-flex;
+    flex-direction: column;
+    height: 356px;
+    align-items: flex-start;
+    gap: 16px;
+    position: absolute;
+    top: 0;
+    left: 22px;
+  }
+  
+  .filme .descfilme {
+    position: relative;
+    width: 404px;
+    margin-top: -1px;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 48px;
+    letter-spacing: 0;
+    line-height: 56px;
+  }
+  
+  .filme .ratingIMDB {
+    position: relative;
+    width: 184px;
+    height: 17px;
+  }
+  
+  .filme .IMDB {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  
+  .filme .imageimdb {
+    position: relative;
+    width: 35px;
+    height: 17px;
+    object-fit: cover;
+  }
+  
+  .filme .avaliacao {
+    position: relative;
+    width: fit-content;
+    font-family: "DM Sans-Regular", Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 12px;
+    white-space: nowrap;
+  }
+  
+  .filme .tomate {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    position: absolute;
+    top: 0;
+    left: 135px;
+  }
+  
+  .filme .tomateimg {
+    position: relative;
+    width: 16px;
+    height: 17px;
+    object-fit: cover;
+  }
+  
+  .filme .infofilme {
+    position: relative;
+    width: fit-content;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+  }
+  
+  .filme .sinopse {
+    position: relative;
+    width: 302px;
+    font-family: "DM Sans-Medium", Helvetica;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: #ffffff;
+    letter-spacing: 0;
+  }
+  
+  .filme .informacoes {
+    position: absolute;
+    width: 552px;
+    top: 356px;
+    left: 0;
+    font-family: "DM Sans-Medium", Helvetica;
+    font-weight: 500;
+    color: #ffffff;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 24px;
+  }
+  
+  .filme .span {
+    font-family: "DM Sans-Medium", Helvetica;
+    font-weight: 500;
+    color: #ffffff;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 24px;
+  }
+  
+  .filme .botao {
+    display: inline-flex;
+    align-items: center;
+    width: 150px;
+    height: 37px;
+    top: 541px;
+    left: 14px;
+    gap: 8px;
+    padding: 6px 16px;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: rgba(190, 18, 60, 1);
+    border-radius: 6px;
+  }
+  
+  .filme .botaoplay {
+    position: relative;
+    width: 35px;
+    height: 35px;
+    right: 13px;
+  }
+  
+  .filme .ver-trailer {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    right: 17px;
+    font-family: "DM Sans", Helvetica;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 1);
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+  }
+  
+  .filme .comprar {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    position: absolute;
+    top: 594px;
+    left: 14px;
+    background-color: rgba(44, 60, 97, 1);
+    border-radius: 6px;
+  }
+  
+  .filme .infocompra {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 1);
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+  }
+  
+  .filme .alugar {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    position: absolute;
+    top: 594px;
+    left: 179px;
+    background-color: rgba(44, 60, 97, 1);
+    border-radius: 6px;
+  }
+  
+  .filme .atoresrelevantes {
+    position: absolute;
+    width: 1244px;
+    height: 501px;
+    top: 2312px;
+    left: 222px;
+    transform: translateX(-15%);
+  }
+  
+  .filme .tituloatores {
+    display: flex;
+    width: 1244px;
+    align-items: center;
+    justify-content: space-around;
+    gap: 83px;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  
+  .filme .descatoresrelevantes {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .filme .listaatores {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 80px;
+    position: absolute;
+    top: 91px;
+    left: 0;
+  }
+  
+  .filme .atores {
+    position: relative;
+    width: 252px;
+    height: 410px;
+  }
+  
+  .filme .ator1 {
+    position: absolute;
+    top: 387px;
+    left: 0;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: normal;
+    color: #ffffff;
+    letter-spacing: 0;
+  }
+  
+  .filme .atoresimg {
+    width: 250px;
+    height: 370px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+  }
+  
+  .filme .ator2 {
+    position: absolute;
+    width: 237px;
+    top: 387px;
+    left: 0;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: normal;
+    white-space: nowrap;
+    color: #ffffff;
+    letter-spacing: 0;
+  }
+  
+  .filme .ator3 {
+    position: absolute;
+    top: 383px;
+    left: 0;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: normal;
+    color: #ffffff;
+    letter-spacing: 0;
+  }
+  
+  .filme .ator4 {
+    position: absolute;
+    top: 381px;
+    left: 0;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .filme .footer {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+    position: absolute;
+    top: 3120px;
+    background-color: transparent;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .filme .social {
+    display: inline-flex;
+    align-items: center;
+    gap: 48px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .filme .socialimg {
+    height: 27.43px;
+    position: relative;
+    width: 24px;
+  }
+  
+  .filme .links {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 48px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .filme .cpf {
+    position: relative;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "DM Sans", Helvetica;
+    font-weight: 700;
+    color:  rgba(185, 28, 28, 1);
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .filme .autores {
+    position: relative;
+    width: fit-content;
+    font-family: "DM Sans", Helvetica;
+    font-weight: 700;
+    color: rgba(107, 114, 128, 1);
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
   
 
+  .filme .overlap-group-batman {
+    background-image: url(../images/Filme/Batman.jpg);
+    background-size: cover;
+    background-position: 50% 50%;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+  }
   
+  .filme .overlap-group-spiderman {
+    background-image: url(../images/Filme/milesmorales.png);
+    background-size: cover;
+    background-position: 50% 50%;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+  }
+  
+  .filme .overlap-group-dunkirk {
+    background-image: url(../images/Filme/Dunkirk.jpg);
+    background-size: cover;
+    background-position: 50% 50%;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+  }
 
   
-
+  .carrinho {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+  }
   
+  .carrinho .div {
+    background-color: #ffffff;
+    width: 1440px;
+    height: 3291px;
+    position: relative;
+  }
+  
+  .carrinho .header {
+    position: absolute;
+    width: 218px;
+    height: 50px;
+    top: 19px;
+    left: 37px;
+    background-color: transparent;
+  }
+  
+  .carrinho .logomovieverse {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: -20px;
+    left: -37px;
+    object-fit: cover;
+  }
+  
+  .carrinho .textlogo {
+    position: absolute;
+    width: 148px;
+    top: -10px;
+    left: 31px;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #000000;
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+
+  .carrinho .main {
+    position: absolute;
+    width: 1328px;
+    height: 696px;
+    top: 113px;
+    left: 62px;
+  }
+
+  .carrinho .informacoes {
+    position: absolute;
+    width: 610px;
+    height: 128px;
+    top: 27px;
+    left: 12px;
+  }
+  
+  .carrinho .infocarrinho {
+    position: absolute;
+    width: 602px;
+    top: -15px;
+    left: 0;
+    font-family: "Smooch Sans", Helvetica;
+    font-weight: 700;
+    color: #1c1c1c;
+    font-size: 75px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+  }
+  
+  .carrinho .infopreco {
+    position: absolute;
+    width: 95px;
+    top: 95px;
+    left: 475px;
+    font-family: "Smooch Sans", Helvetica;
+    font-weight: 700;
+    color: #000000;
+    font-size: 25px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+  }
+  
+  .carrinho .infonome {
+    position: absolute;
+    width: 80px;
+    top: 95px;
+    left: 186px;
+    font-family: "Smooch Sans", Helvetica;
+    font-weight: 700;
+    color: #000000;
+    font-size: 25px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+  }
+  
+  .carrinho .infoartigo {
+    position: absolute;
+    width: 81px;
+    top: 95px;
+    left: 37px;
+    font-family: "Smooch Sans", Helvetica;
+    font-weight: 700;
+    color: #000000;
+    font-size: 25px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+  }
+
+  .carrinho .filme {
+    position: absolute;
+    width: 557px;
+    height: 179px;
+    top: 200px;
+    left: 0;
+  }
+  
+  .carrinho .exemplo {
+    width: 140px;
+    height: 110px;
+    position: absolute;
+    top: -4px;
+    left: 12px;
+    object-fit: cover;
+  }
+  
+  .carrinho .nomefilme {
+    position: absolute;
+    width: 242px;
+    top: 39px;
+    left: 182px;
+    font-family: "Smooch Sans", Helvetica;
+    font-weight: 700;
+    color: #000000;
+    font-size: 25px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .carrinho .tipodecompra {
+    position: absolute;
+    width: 231px;
+    top: 125px;
+    left: 182px;
+    font-family: "Smooch Sans", Helvetica;
+    font-weight: 700;
+    color: #000000;
+    font-size: 25px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .carrinho .preco {
+    width: 64px;
+    top: 40px;
+    position: absolute;
+    left: 487px;
+    font-family: "Smooch Sans", Helvetica;
+    font-weight: 700;
+    color: #000000;
+    font-size: 25px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+
+  .carrinho .checkout {
+    position: absolute;
+    width: 494px;
+    height: 61px;
+    top: 435px;
+    left: 125px;
+  }
+  
+  .carrinho .overlap-group {
+    position: relative;
+    width: 492px;
+    height: 61px;
+    background-color: #1c1c1c;
+    border-radius: 13px;
+  }
+  
+  .carrinho .boxcheckout {
+    position: absolute;
+    width: 190px;
+    top: 14px;
+    left: 149px;
+    font-family: "Poppins", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .carrinho .logo1movieverse {
+    width: 530px;
+    height: 530px;
+    left: 950px;
+    position: absolute;
+    top: 0;
+    object-fit: cover;
+  }
+  
+  .recupera {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+  }
+  
+  .recupera .div {
+    background-color: #ffffff;
+    width: 1440px;
+    height: 100%;
+    position: relative;
+  }
+  
+  .recupera .header {
+    position: absolute;
+    width: 219px;
+    height: 50px;
+    top: 0;
+    left: 0;
+    background-color: transparent;
+  }
+  
+  .recupera .textlogo {
+    position: absolute;
+    width: 148px;
+    top: 7px;
+    left: 69px;
+    font-family: "DM Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #000000;
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .recupera .logomovieverse {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+  }
+  
+  .recupera .overlap {
+    position: absolute;
+    width: 1355px;
+    height: 672px;
+    top: 53px;
+    left: 77px;
+  }
+  
+  .recupera .main {
+    position: absolute;
+    width: 1243px;
+    height: 635px;
+    top: 37px;
+    left: 137px;
+  }
+  
+  .recupera .recuperapass {
+    position: absolute;
+    width: 514px;
+    height: 129px;
+    top: 97px;
+    left: 5px;
+  }
+  
+  .recupera .descrecuperapass {
+    position: absolute;
+    width: 400px;
+    top: -15px;
+    left: -45px;
+    font-family: "Smooch Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #1c1c1c;
+    font-size: 67px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+  }
+  
+  .recupera .mail {
+    position: absolute;
+    width: 439px;
+    height: 61px;
+    top: 196px;
+    left: 99px;
+  }
+  .recupera .box {
+    position: relative;
+    width: 437px;
+    height: 61px;
+    background-color: #f2f2f2;
+    border-radius: 13px;
+  }
+  
+  .recupera .descmail {
+    position: absolute;
+    width: 250px;
+    top: 23px;
+    left: 51px;
+    font-family: "Poppins-Regular", Helvetica;
+    font-weight: 400;
+    color: #1c1c1c;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+    border: none;
+    background-color: #f2f2f2;
+  }
+  
+  .recupera .iconmail {
+    left: 15px;
+    position: absolute;
+    width: 24px;
+    height: 28px;
+    top: 16px;
+  }
+  
+  .recupera .recuperar-password {
+    position: absolute;
+    width: 439px;
+    height: 61px;
+    top: 429px;
+    left: 113px;
+  }
+  
+  .recupera .overlap-group {
+    position: relative;
+    width: 437px;
+    height: 61px;
+    border-radius: 13px;
+  }
+  
+  .recupera .boxrecuperar-password {
+    position: absolute;
+    width: 437px;
+    height: 61px;
+    top: -120px;
+    left: -13px;
+    background-color: #1c1c1c;
+    border-radius: 13px;
+  }
+  
+  .recupera .descrecuperar-password {
+    position: absolute;
+    width: 160px;
+    top: -97px;
+    left: 134px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .recupera .logo1movieverse {
+    position: absolute;
+    width: 530px;
+    height: 530px;
+    top: 50px;
+    left: 780px;
+    object-fit: cover;
+  }

@@ -22,6 +22,7 @@ $this->registerMetaTag(['name' => 'keywords', 'content' => $this->params['meta_k
 $this->registerLinkTag(['rel' => 'icon', 'type' => 'image/x-icon', 'href' => Yii::getAlias('@web/favicon.ico')]);
 $action = isset($this->params['action']) ? $this->params['action'] : '';
 $session = isset($this->params['session']) ? $this->params['session'] : '';
+$movies = isset($this->params['movies']) ? $this->params['movies'] : '';
 ?>
 <?php $this->beginPage() ?>
 <!DOCTYPE html>
@@ -94,37 +95,15 @@ $session = isset($this->params['session']) ? $this->params['session'] : '';
 <?php if ( $action === 'register'): ?>
   <?= $content ?>
 <?php endif ?>
-<!--
-<header id="header">
-    <?php
-    NavBar::begin([
-        'brandLabel' => Yii::$app->name,
-        'brandUrl' => Yii::$app->homeUrl,
-        'options' => ['class' => 'navbar-expand-md navbar-dark bg-dark fixed-top']
-    ]);
-    echo Nav::widget([
-        'options' => ['class' => 'navbar-nav'],
-        'items' => [
-            ['label' => 'Home', 'url' => ['/site/index']],
-            ['label' => 'About', 'url' => ['/site/about']],
-            ['label' => 'Contact', 'url' => ['/site/contact']],
-            Yii::$app->user->isGuest
-                ? ['label' => 'Login', 'url' => ['/site/login']]
-                : '<li class="nav-item">'
-                    . Html::beginForm(['/site/logout'])
-                    . Html::submitButton(
-                        'Logout (' . Yii::$app->user->identity->username . ')',
-                        ['class' => 'nav-link btn btn-link logout']
-                    )
-                    . Html::endForm()
-                    . '</li>'
-        ]
-    ]);
-    NavBar::end();
-    ?>
-</header>
-
-        -->
+<?php if ( $action === 'filme'): ?>
+  <?= $content ?>
+<?php endif ?>
+<?php if ( $action === 'checkout'): ?>
+  <?= $content ?>
+<?php endif ?>
+<?php if ( $action === 'recover'): ?>
+  <?= $content ?>
+<?php endif ?>
 <?php $this->endBody() ?>
 </body>
 </html>
